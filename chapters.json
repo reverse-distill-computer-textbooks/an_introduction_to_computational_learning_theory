@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1 · Learning with a probabilistic guarantee",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2 · Why short explanations generalize",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3 · Measure expressiveness on finite samples",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4 · From a slight edge to reliable decisions",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5 · Learn from moments despite flipped labels",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6 · Prediction barriers that outlast a change of representation",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7 · Transfer learning guarantees by reduction",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8 · Learn automata by choosing experiments",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9 · Probability tools for learning proofs",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "Sources and edition notes",
+    "file": "docs/references.md"
+  }
+]
